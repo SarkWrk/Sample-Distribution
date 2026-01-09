@@ -1,0 +1,10 @@
+To skip generating a population:
+
+Create a file called "population_data.csv"
+and input a pre-made population dataset,
+
+The data should be formatted as:
+[index]: value
+Where index is an increasing integer
+(Note: do not skip index values)
+and value is a real number
