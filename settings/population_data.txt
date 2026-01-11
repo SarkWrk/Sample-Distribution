@@ -1,6 +1,6 @@
 To skip generating a population:
 
-Create a file called "population_data.csv"
+Create a file called "population_data.json"
 and input a pre-made population dataset,
 
 The data should be formatted as:
