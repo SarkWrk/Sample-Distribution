@@ -1,0 +1,4 @@
+Results from simulations end up here
+They are marked as
+[n=[sample size]-samples=[amount of samples]MM-DD-HH-MM]
+based on when the simulation is completed
